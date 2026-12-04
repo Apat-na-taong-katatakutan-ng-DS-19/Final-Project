@@ -1,0 +1,10 @@
+﻿nutrient,unit,daily_male_19_29_per_day,daily_female_19_29_per_day,per_meal_male_(daily/3),per_meal_female_(daily/3)
+energy,kcal,2530,1930,843.3,643.3
+protein,g,71,62,23.7,20.7
+calcium,mg,750,750,250.0,250.0
+iron,mg,12,28,4.0,9.3
+vitA,ug RAE,700,600,233.3,200.0
+vitC,mg,70,60,23.3,20.0
+,,,,,
+"Source: Food and Nutrition Research Institute, DOST. Philippine Dietary Reference Intakes 2015 (revised Sept 2018), as reproduced in FDA Annex A (Tables 2 to 4), adults 19-29 years.",,,,,
+Women's iron (28 mg/day) is shown in parentheses in the source: it cannot be met by a usual diet alone. Use the male values as the model reference (FDA labeling reference).,,,,,
