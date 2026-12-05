@@ -54,9 +54,9 @@ Before starting any work, always grab the latest changes from GitHub:
 
 No GitHub account or installation needed—just tap the button or link below using any web browser on your phone:
 
-[![Open In Colab](https://google.com)](https://google.com)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Apat-na-taong-katatakutan-ng-DS-19/Final-Project/blob/main/analysis.ipynb)
 
-**Direct Link:** `https://google.com`
+**Direct Link:** `https://colab.research.google.com/github/Apat-na-taong-katatakutan-ng-DS-19/Final-Project/blob/main/analysis.ipynb`
 
 ### Steps to Run:
 1. Tap the **Open in Colab** badge or direct link above.
