@@ -49,3 +49,18 @@ pip install -r requirements.txt
 Before starting any work, always grab the latest changes from GitHub:
 * **GitHub Desktop:** Click **Fetch origin**, then **Pull origin**.
 * **Terminal:** Run `git pull` inside the `Final-Project` folder.
+
+## Run on Your Phone (Google Colab)
+
+No GitHub account or installation needed—just tap the button or link below using any web browser on your phone:
+
+[![Open In Colab](https://google.com)](https://google.com)
+
+**Direct Link:** `https://google.com`
+
+### Steps to Run:
+1. Tap the **Open in Colab** badge or direct link above.
+2. Sign in with your **Google / Gmail account** if prompted.
+3. Tap the **Menu (`☰`)** at the top-left (or **Runtime** on desktop) and select **Run all**.
+4. Tap **Run anyway** if a warning pops up saying the notebook was not authored by Google.
+5. Scroll down to view all tables, charts, and results.
