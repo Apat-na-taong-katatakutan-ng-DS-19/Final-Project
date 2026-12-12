@@ -1,0 +1,3 @@
+person,model,metric,score_php,benchmark_php,vs_22_php_diff,kasya_ba_22,proven_optimal,optimality_gap,solve_seconds,all_rules_pass
+male,"Mixed-integer linear programming (SciPy milp, HiGHS)","Total cost of one meal (PHP), minimised",80.0,22.0,58.0,False,True,0.0,0.108,True
+female,"Mixed-integer linear programming (SciPy milp, HiGHS)","Total cost of one meal (PHP), minimised",70.0,22.0,48.0,False,True,0.0,0.099,True

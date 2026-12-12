@@ -1,0 +1,11 @@
+person,plan,dish,venue,price_php,servings,subtotal_php
+male,best value,1 Cup Rice,EBL Canteen,10.0,2,20.0
+male,best value,Chopsuey,Castillo,30.0,1,30.0
+male,best value,Pansit,EBL Canteen,30.0,1,30.0
+female,best value,1 Cup Rice,Castillo,10.0,1,10.0
+female,best value,Chopsuey,Castillo,30.0,1,30.0
+female,best value,Pansit,EBL Canteen,30.0,1,30.0
+male,one stop Castillo,1 Cup Rice,Castillo,10.0,3,30.0
+male,one stop Castillo,Chopsuey,Castillo,30.0,2,60.0
+female,one stop Castillo,1 Cup Rice,Castillo,10.0,2,20.0
+female,one stop Castillo,Chopsuey,Castillo,30.0,2,60.0

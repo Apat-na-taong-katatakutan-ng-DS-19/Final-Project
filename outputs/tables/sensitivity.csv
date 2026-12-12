@@ -1,0 +1,11 @@
+person,scenario,cost_php,change_vs_baseline,vs_22_php_diff,meal
+male,Baseline,80.0,0.0,58.0,2x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+male,No fiber requirement,35.0,-45.0,13.0,1x 1 Cup Rice; 1x Lumpia; 1x Pastil
+male,No sodium cap,60.0,-20.0,38.0,1x Ham; 2x Pancit Canton
+male,No energy upper limit,80.0,0.0,58.0,2x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+male,Up to 3 servings per dish,80.0,0.0,58.0,2x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+female,Baseline,70.0,0.0,48.0,1x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+female,No fiber requirement,25.0,-45.0,3.0,1x Lumpia; 1x Pastil
+female,No sodium cap,65.0,-5.0,43.0,1x Chopsuey; 1x Ham; 1x Pancit Canton
+female,No energy upper limit,70.0,0.0,48.0,1x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+female,Up to 3 servings per dish,70.0,0.0,48.0,1x 1 Cup Rice; 1x Chopsuey; 1x Pansit

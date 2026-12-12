@@ -1,0 +1,15 @@
+person,where,cost_php,vs_22_php_diff,fiber_g,sodium_mg,meets_fiber,meets_sodium,meal
+male,Any venue (mix),80.0,58.0,7.9,648,True,True,2x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+male,Ate Ling's,110.0,88.0,7.2,745,True,False,2x 1 Cup Rice; 2x Pansit
+male,CSM Canteen,77.0,55.0,2.1,693,False,False,1x 1 Cup Rice; 1x Lumpia; 1x Sinuglaw
+male,Castillo,65.0,43.0,5.8,607,False,True,2x 1 Cup Rice; 1x Chopsuey; 1x Pastil
+male,EBL Canteen,80.0,58.0,7.2,745,True,False,2x 1 Cup Rice; 2x Pansit
+male,Honesty Stores,70.0,48.0,2.6,669,False,False,2x Pork Guisado with Rice
+male,Kalimudan,110.0,88.0,6.6,624,False,True,1x 1 Cup Rice; 2x Pancit with Rice
+female,Any venue (mix),70.0,48.0,7.3,647,True,True,1x 1 Cup Rice; 1x Chopsuey; 1x Pansit
+female,Ate Ling's,80.0,58.0,6.4,700,False,False,2x 1 Cup Rice; 1x Sunny Side Up Egg; 1x Pakbet
+female,CSM Canteen,65.0,43.0,1.5,691,False,False,1x Lumpia; 1x Sinuglaw
+female,Castillo,80.0,58.0,8.6,552,True,True,2x 1 Cup Rice; 2x Chopsuey
+female,EBL Canteen,80.0,58.0,7.2,786,True,False,2x 1 Cup Rice; 1x Ginisang Kangkong; 1x Pansit
+female,Honesty Stores,70.0,48.0,1.7,659,False,True,2x Pastil
+female,Kalimudan,70.0,48.0,4.2,314,False,True,2x 1 Cup Rice; 1x Pancit with Rice
