@@ -1,0 +1,9 @@
+person,max_servings_per_dish,cost_php
+male,1,
+male,2,80.0
+male,3,80.00000000000004
+male,4,80.0
+female,1,70.0
+female,2,70.0
+female,3,70.0
+female,4,70.0

@@ -1,0 +1,9 @@
+person,rules_included,cost_php,vs_22_php_diff
+male,Energy only,35.0,13.0
+male,+ protein,35.0,13.0
+male,+ sodium cap,35.0,13.0
+male,+ fiber (all rules),80.0,58.0
+female,Energy only,25.0,3.0
+female,+ protein,25.0,3.0
+female,+ sodium cap,25.0,3.0
+female,+ fiber (all rules),70.0,48.0
